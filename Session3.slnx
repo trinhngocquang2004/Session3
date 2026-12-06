@@ -2,5 +2,12 @@
   <Folder Name="/Solution Items/">
     <File Path="Student" />
   </Folder>
-  <Project Path="Lab3.00/Lab3_00.csproj" />
+  <Project Path="Lab3_00/Lab3_00.csproj" />
+  <Project Path="Lab3_01/Lab3_01.csproj" />
+  <Project Path="Lab3_02/Lab3_02.csproj" />
+  <Project Path="Lab3_03/Lab3_03.csproj" />
+  <Project Path="Lab3_04/Lab3_04.csproj" Id="f6015546-c5c6-4661-8d2a-4d20e402360e" />
+  <Project Path="Lab3_05/Lab3_05.csproj" Id="723bc56e-9501-4197-9e14-bfeef3594fff" />
+  <Project Path="Lab3_06/Lab3_06.csproj" Id="083ad574-1a46-4234-b2ce-bcfded3f617c" />
+  <Project Path="Lab3_07/Lab3_07.csproj" Id="107381e3-6644-4342-96c6-ffef90ca2a10" />
 </Solution>
