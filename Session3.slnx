@@ -2,5 +2,18 @@
   <Folder Name="/Solution Items/">
     <File Path="Student" />
   </Folder>
-  <Project Path="Lab3.00/Lab3_00.csproj" />
+  <Project Path="Lab3_00/Lab3_00.csproj" />
+  <Project Path="Lab3_01/Lab3_01.csproj" />
+  <Project Path="Lab3_02/Lab3_02.csproj" />
+  <Project Path="Lab3_03/Lab3_03.csproj" />
+  <Project Path="Lab3_04/Lab3_04.csproj" Id="f6015546-c5c6-4661-8d2a-4d20e402360e" />
+  <Project Path="Lab3_05/Lab3_05.csproj" Id="723bc56e-9501-4197-9e14-bfeef3594fff" />
+  <Project Path="Lab3_06/Lab3_06.csproj" Id="083ad574-1a46-4234-b2ce-bcfded3f617c" />
+  <Project Path="Lab3_07/Lab3_07.csproj" Id="107381e3-6644-4342-96c6-ffef90ca2a10" />
+  <Project Path="Lab3_08/Lab3_08.csproj" Id="8dcb7f1a-430f-4997-9deb-71c9afad3936" />
+  <Project Path="Lab3_09/Lab3_09.csproj" Id="22394261-18a6-45d8-84f2-6aee81206096" />
+  <Project Path="Lab3_10/Lab3_10.csproj" Id="99064c8d-97f9-492f-b76d-6baf79214642" />
+  <Project Path="Lab3_11/Lab3_11.csproj" Id="e2941d31-89ec-4189-ad5f-888dfc128fe0" />
+  <Project Path="Lab3_12/Lab3_12.csproj" Id="cec06ee9-c7ab-420b-b207-762dd588f21c" />
+  <Project Path="Lab3_13/Lab3_13.csproj" Id="76966f86-7072-490f-b70b-8f93cf8b18a5" />
 </Solution>
