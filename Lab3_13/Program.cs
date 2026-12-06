@@ -6,8 +6,7 @@ CultureInfo.CurrentCulture = new CultureInfo("vi-VN");
 var ql = new QuanLyHocVien();
 while (true)
 {
-    Console.WriteLine("
-===== QUẢN LÝ HỌC VIÊN ===== ");
+    Console.WriteLine("===== QUẢN LÝ HỌC VIÊN ===== ");
     Console.WriteLine("1. Thêm 2. Danh sách 3. Tìm theo mã 4. Thống kê 0. Thoát");
     Console.Write("Chọn: ");
     switch (Console.ReadLine())
